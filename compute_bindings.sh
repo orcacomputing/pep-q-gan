@@ -2,7 +2,7 @@
 fh=311
 
 root_dir="outputs"
-netmhc_executable_path="netMHCpan-4.2/netMHCpan"
+netmhc_executable_path="path/to/netMHCpan"
 
 model_dirs=()
 
