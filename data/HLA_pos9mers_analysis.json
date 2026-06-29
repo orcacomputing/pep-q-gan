@@ -1,0 +1,637 @@
+{
+  "input_file": "data/HLA_pos9mers.txt",
+  "total_entries": 105971,
+  "unique_hla_types": 126,
+  "hla_type_analysis": [
+    {
+      "hla_type": "HLA-A02:01",
+      "count": 7221,
+      "proportion": 6.814128393617122
+    },
+    {
+      "hla_type": "HLA-B07:02",
+      "count": 5433,
+      "proportion": 5.126874333544083
+    },
+    {
+      "hla_type": "HLA-A29:02",
+      "count": 4974,
+      "proportion": 4.693736965773655
+    },
+    {
+      "hla_type": "HLA-B57:01",
+      "count": 4845,
+      "proportion": 4.572005548687849
+    },
+    {
+      "hla_type": "HLA-B40:02",
+      "count": 3956,
+      "proportion": 3.7330967906313988
+    },
+    {
+      "hla_type": "HLA-B15:01",
+      "count": 3949,
+      "proportion": 3.7264912098593013
+    },
+    {
+      "hla_type": "HLA-A24:02",
+      "count": 3226,
+      "proportion": 3.044229081541176
+    },
+    {
+      "hla_type": "HLA-A02:07",
+      "count": 2951,
+      "proportion": 2.7847241226373254
+    },
+    {
+      "hla_type": "HLA-B08:01",
+      "count": 2742,
+      "proportion": 2.5875003538703987
+    },
+    {
+      "hla_type": "HLA-C05:01",
+      "count": 2614,
+      "proportion": 2.466712591180606
+    },
+    {
+      "hla_type": "HLA-B27:09",
+      "count": 2535,
+      "proportion": 2.3921638938954994
+    },
+    {
+      "hla_type": "HLA-B27:05",
+      "count": 2432,
+      "proportion": 2.2949674911060574
+    },
+    {
+      "hla_type": "HLA-A02:04",
+      "count": 2326,
+      "proportion": 2.1949401251285727
+    },
+    {
+      "hla_type": "HLA-C08:02",
+      "count": 2229,
+      "proportion": 2.1034056487152144
+    },
+    {
+      "hla_type": "HLA-A01:01",
+      "count": 2222,
+      "proportion": 2.0968000679431165
+    },
+    {
+      "hla_type": "HLA-A03:01",
+      "count": 2169,
+      "proportion": 2.046786384954374
+    },
+    {
+      "hla_type": "HLA-B44:03",
+      "count": 2142,
+      "proportion": 2.021307716261996
+    },
+    {
+      "hla_type": "HLA-B44:02",
+      "count": 2126,
+      "proportion": 2.0062092459257723
+    },
+    {
+      "hla_type": "HLA-B57:03",
+      "count": 2049,
+      "proportion": 1.933547857432694
+    },
+    {
+      "hla_type": "HLA-B51:01",
+      "count": 2042,
+      "proportion": 1.9269422766605957
+    },
+    {
+      "hla_type": "HLA-C16:01",
+      "count": 1987,
+      "proportion": 1.8750412848798255
+    },
+    {
+      "hla_type": "HLA-B27:01",
+      "count": 1973,
+      "proportion": 1.8618301233356296
+    },
+    {
+      "hla_type": "HLA-B58:01",
+      "count": 1772,
+      "proportion": 1.6721555897368148
+    },
+    {
+      "hla_type": "HLA-C03:04",
+      "count": 1629,
+      "proportion": 1.5372130111068123
+    },
+    {
+      "hla_type": "HLA-C15:02",
+      "count": 1612,
+      "proportion": 1.5211708863745743
+    },
+    {
+      "hla_type": "HLA-C14:02",
+      "count": 1605,
+      "proportion": 1.5145653056024762
+    },
+    {
+      "hla_type": "HLA-C06:02",
+      "count": 1577,
+      "proportion": 1.4881429825140842
+    },
+    {
+      "hla_type": "HLA-B15:02",
+      "count": 1514,
+      "proportion": 1.4286927555652018
+    },
+    {
+      "hla_type": "HLA-C02:02",
+      "count": 1501,
+      "proportion": 1.4164252484170197
+    },
+    {
+      "hla_type": "HLA-A11:01",
+      "count": 1460,
+      "proportion": 1.3777354181804455
+    },
+    {
+      "hla_type": "HLA-B40:01",
+      "count": 1347,
+      "proportion": 1.2711024714308632
+    },
+    {
+      "hla_type": "HLA-B46:01",
+      "count": 1310,
+      "proportion": 1.236187258778345
+    },
+    {
+      "hla_type": "HLA-B27:02",
+      "count": 1293,
+      "proportion": 1.220145134046107
+    },
+    {
+      "hla_type": "HLA-C04:01",
+      "count": 1260,
+      "proportion": 1.189004538977645
+    },
+    {
+      "hla_type": "HLA-A02:03",
+      "count": 1217,
+      "proportion": 1.1484273999490426
+    },
+    {
+      "hla_type": "HLA-C12:03",
+      "count": 1158,
+      "proportion": 1.0927517905842166
+    },
+    {
+      "hla_type": "HLA-C01:02",
+      "count": 1140,
+      "proportion": 1.0757660114559644
+    },
+    {
+      "hla_type": "HLA-B35:01",
+      "count": 1122,
+      "proportion": 1.0587802323277122
+    },
+    {
+      "hla_type": "HLA-B27:07",
+      "count": 1116,
+      "proportion": 1.0531183059516283
+    },
+    {
+      "hla_type": "HLA-A68:02",
+      "count": 1034,
+      "proportion": 0.97573864547848
+    },
+    {
+      "hla_type": "HLA-B27:08",
+      "count": 966,
+      "proportion": 0.9115701465495276
+    },
+    {
+      "hla_type": "HLA-C03:03",
+      "count": 857,
+      "proportion": 0.8087118173840012
+    },
+    {
+      "hla_type": "HLA-C07:02",
+      "count": 789,
+      "proportion": 0.744543318455049
+    },
+    {
+      "hla_type": "HLA-B27:04",
+      "count": 778,
+      "proportion": 0.734163120098895
+    },
+    {
+      "hla_type": "HLA-B27:06",
+      "count": 756,
+      "proportion": 0.7134027233865868
+    },
+    {
+      "hla_type": "HLA-A31:01",
+      "count": 733,
+      "proportion": 0.6916986722782648
+    },
+    {
+      "hla_type": "HLA-B39:01",
+      "count": 662,
+      "proportion": 0.6246992101612705
+    },
+    {
+      "hla_type": "HLA-B18:01",
+      "count": 622,
+      "proportion": 0.5869530343207103
+    },
+    {
+      "hla_type": "HLA-B54:01",
+      "count": 595,
+      "proportion": 0.5614743656283323
+    },
+    {
+      "hla_type": "HLA-B45:01",
+      "count": 512,
+      "proportion": 0.4831510507591699
+    },
+    {
+      "hla_type": "HLA-B51:08",
+      "count": 486,
+      "proportion": 0.45861603646280585
+    },
+    {
+      "hla_type": "HLA-B27:03",
+      "count": 467,
+      "proportion": 0.44068660293853973
+    },
+    {
+      "hla_type": "HLA-A32:01",
+      "count": 436,
+      "proportion": 0.4114333166621057
+    },
+    {
+      "hla_type": "HLA-B50:01",
+      "count": 426,
+      "proportion": 0.40199677270196565
+    },
+    {
+      "hla_type": "HLA-C17:01",
+      "count": 400,
+      "proportion": 0.37746175840560153
+    },
+    {
+      "hla_type": "HLA-B56:01",
+      "count": 395,
+      "proportion": 0.3727434864255315
+    },
+    {
+      "hla_type": "HLA-B41:01",
+      "count": 324,
+      "proportion": 0.30574402430853725
+    },
+    {
+      "hla_type": "HLA-C07:01",
+      "count": 319,
+      "proportion": 0.30102575232846723
+    },
+    {
+      "hla_type": "HLA-B39:06",
+      "count": 283,
+      "proportion": 0.26705419407196307
+    },
+    {
+      "hla_type": "HLA-B14:02",
+      "count": 227,
+      "proportion": 0.21420954789517885
+    },
+    {
+      "hla_type": "HLA-A02:05",
+      "count": 209,
+      "proportion": 0.1972237687669268
+    },
+    {
+      "hla_type": "HLA-B49:01",
+      "count": 158,
+      "proportion": 0.1490973945702126
+    },
+    {
+      "hla_type": "HLA-A24:13",
+      "count": 144,
+      "proportion": 0.13588623302601655
+    },
+    {
+      "hla_type": "HLA-B35:03",
+      "count": 130,
+      "proportion": 0.1226750714818205
+    },
+    {
+      "hla_type": "HLA-B39:24",
+      "count": 128,
+      "proportion": 0.12078776268979248
+    },
+    {
+      "hla_type": "HLA-A24:06",
+      "count": 114,
+      "proportion": 0.10757660114559643
+    },
+    {
+      "hla_type": "HLA-B73:01",
+      "count": 104,
+      "proportion": 0.0981400571854564
+    },
+    {
+      "hla_type": "HLA-B18:03",
+      "count": 104,
+      "proportion": 0.0981400571854564
+    },
+    {
+      "hla_type": "HLA-B35:08",
+      "count": 104,
+      "proportion": 0.0981400571854564
+    },
+    {
+      "hla_type": "HLA-A23:01",
+      "count": 101,
+      "proportion": 0.09530909399741438
+    },
+    {
+      "hla_type": "HLA-A26:01",
+      "count": 101,
+      "proportion": 0.09530909399741438
+    },
+    {
+      "hla_type": "HLA-B15:11",
+      "count": 92,
+      "proportion": 0.08681620443328836
+    },
+    {
+      "hla_type": "HLA-B44:09",
+      "count": 62,
+      "proportion": 0.05850657255286823
+    },
+    {
+      "hla_type": "HLA-B44:27",
+      "count": 58,
+      "proportion": 0.054731954968812224
+    },
+    {
+      "hla_type": "HLA-B41:03",
+      "count": 39,
+      "proportion": 0.036802521444546155
+    },
+    {
+      "hla_type": "HLA-B13:01",
+      "count": 36,
+      "proportion": 0.033971558256504136
+    },
+    {
+      "hla_type": "HLA-B44:28",
+      "count": 35,
+      "proportion": 0.033027903860490135
+    },
+    {
+      "hla_type": "HLA-A66:01",
+      "count": 34,
+      "proportion": 0.032084249464476126
+    },
+    {
+      "hla_type": "HLA-B44:08",
+      "count": 29,
+      "proportion": 0.027365977484406112
+    },
+    {
+      "hla_type": "HLA-B13:02",
+      "count": 28,
+      "proportion": 0.02642232308839211
+    },
+    {
+      "hla_type": "HLA-B37:01",
+      "count": 24,
+      "proportion": 0.02264770550433609
+    },
+    {
+      "hla_type": "HLA-B35:02",
+      "count": 23,
+      "proportion": 0.02170405110832209
+    },
+    {
+      "hla_type": "HLA-B47:01",
+      "count": 17,
+      "proportion": 0.016042124732238063
+    },
+    {
+      "hla_type": "HLA-B14:03",
+      "count": 16,
+      "proportion": 0.01509847033622406
+    },
+    {
+      "hla_type": "HLA-A68:01",
+      "count": 15,
+      "proportion": 0.014154815940210057
+    },
+    {
+      "hla_type": "HLA-B15:17",
+      "count": 13,
+      "proportion": 0.01226750714818205
+    },
+    {
+      "hla_type": "HLA-A30:02",
+      "count": 13,
+      "proportion": 0.01226750714818205
+    },
+    {
+      "hla_type": "HLA-B15:10",
+      "count": 13,
+      "proportion": 0.01226750714818205
+    },
+    {
+      "hla_type": "HLA-B41:04",
+      "count": 13,
+      "proportion": 0.01226750714818205
+    },
+    {
+      "hla_type": "HLA-A66:02",
+      "count": 10,
+      "proportion": 0.009436543960140039
+    },
+    {
+      "hla_type": "HLA-B15:16",
+      "count": 10,
+      "proportion": 0.009436543960140039
+    },
+    {
+      "hla_type": "HLA-B15:08",
+      "count": 9,
+      "proportion": 0.008492889564126034
+    },
+    {
+      "hla_type": "HLA-B15:09",
+      "count": 9,
+      "proportion": 0.008492889564126034
+    },
+    {
+      "hla_type": "HLA-B39:09",
+      "count": 8,
+      "proportion": 0.00754923516811203
+    },
+    {
+      "hla_type": "HLA-B27:10",
+      "count": 8,
+      "proportion": 0.00754923516811203
+    },
+    {
+      "hla_type": "HLA-C12:02",
+      "count": 7,
+      "proportion": 0.006605580772098028
+    },
+    {
+      "hla_type": "HLA-B41:02",
+      "count": 7,
+      "proportion": 0.006605580772098028
+    },
+    {
+      "hla_type": "HLA-B42:01",
+      "count": 6,
+      "proportion": 0.005661926376084023
+    },
+    {
+      "hla_type": "HLA-B15:13",
+      "count": 6,
+      "proportion": 0.005661926376084023
+    },
+    {
+      "hla_type": "HLA-B57:02",
+      "count": 6,
+      "proportion": 0.005661926376084023
+    },
+    {
+      "hla_type": "HLA-A02:14",
+      "count": 6,
+      "proportion": 0.005661926376084023
+    },
+    {
+      "hla_type": "HLA-B38:01",
+      "count": 5,
+      "proportion": 0.0047182719800700195
+    },
+    {
+      "hla_type": "HLA-B55:02",
+      "count": 5,
+      "proportion": 0.0047182719800700195
+    },
+    {
+      "hla_type": "HLA-A03:02",
+      "count": 5,
+      "proportion": 0.0047182719800700195
+    },
+    {
+      "hla_type": "HLA-B15:42",
+      "count": 5,
+      "proportion": 0.0047182719800700195
+    },
+    {
+      "hla_type": "HLA-B41:05",
+      "count": 5,
+      "proportion": 0.0047182719800700195
+    },
+    {
+      "hla_type": "HLA-B58:02",
+      "count": 4,
+      "proportion": 0.003774617584056015
+    },
+    {
+      "hla_type": "HLA-B35:04",
+      "count": 4,
+      "proportion": 0.003774617584056015
+    },
+    {
+      "hla_type": "HLA-B51:02",
+      "count": 4,
+      "proportion": 0.003774617584056015
+    },
+    {
+      "hla_type": "HLA-B52:01",
+      "count": 4,
+      "proportion": 0.003774617584056015
+    },
+    {
+      "hla_type": "HLA-C12:04",
+      "count": 3,
+      "proportion": 0.0028309631880420114
+    },
+    {
+      "hla_type": "HLA-B35:06",
+      "count": 3,
+      "proportion": 0.0028309631880420114
+    },
+    {
+      "hla_type": "HLA-A30:03",
+      "count": 3,
+      "proportion": 0.0028309631880420114
+    },
+    {
+      "hla_type": "HLA-B44:05",
+      "count": 3,
+      "proportion": 0.0028309631880420114
+    },
+    {
+      "hla_type": "HLA-A30:04",
+      "count": 3,
+      "proportion": 0.0028309631880420114
+    },
+    {
+      "hla_type": "HLA-A01:03",
+      "count": 3,
+      "proportion": 0.0028309631880420114
+    },
+    {
+      "hla_type": "HLA-A30:01",
+      "count": 3,
+      "proportion": 0.0028309631880420114
+    },
+    {
+      "hla_type": "HLA-B39:05",
+      "count": 3,
+      "proportion": 0.0028309631880420114
+    },
+    {
+      "hla_type": "HLA-B39:10",
+      "count": 2,
+      "proportion": 0.0018873087920280075
+    },
+    {
+      "hla_type": "HLA-B41:06",
+      "count": 2,
+      "proportion": 0.0018873087920280075
+    },
+    {
+      "hla_type": "HLA-B55:01",
+      "count": 2,
+      "proportion": 0.0018873087920280075
+    },
+    {
+      "hla_type": "HLA-C07:04",
+      "count": 2,
+      "proportion": 0.0018873087920280075
+    },
+    {
+      "hla_type": "HLA-B15:03",
+      "count": 2,
+      "proportion": 0.0018873087920280075
+    },
+    {
+      "hla_type": "HLA-B15:18",
+      "count": 2,
+      "proportion": 0.0018873087920280075
+    },
+    {
+      "hla_type": "HLA-A25:01",
+      "count": 1,
+      "proportion": 0.0009436543960140037
+    },
+    {
+      "hla_type": "HLA-B50:02",
+      "count": 1,
+      "proportion": 0.0009436543960140037
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+# Ignore environment-specific files
+.vscode/
+.venv/
+
+# Distribution and package files
+*.egg-info/
+build/
+
+# uv
+uv.lock
+
+# Ignore Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ignore results and logs
+outputs*/

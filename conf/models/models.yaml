@@ -1,0 +1,16 @@
+hidden_size: 512
+model_name: model
+generator:
+  _target_: pepqgan.${models.model_name}.Generator
+  seq_len: ??? # Set dynamically
+  hla_len: ??? # Set dynamically
+  alphabet_size: ??? # Set dynamically
+  z_dim: ??? # Set dynamically
+  hidden_size: ${models.hidden_size}
+
+discriminator:
+  _target_: pepqgan.${models.model_name}.Discriminator
+  seq_len: ??? # Set dynamically
+  hla_len: ??? # Set dynamically
+  alphabet_size: ??? # Set dynamically
+  hidden_size: ${models.hidden_size}

@@ -1,0 +1,16 @@
+hydra:
+    run:
+        dir: outputs/${models.model_name}/${latent.latent_type}/seed_${seed}
+
+defaults:
+    - _self_
+    - latent: gaussian
+    - models: models
+    - training: di5
+    - override hydra/job_logging: none
+
+train_data: data/HLA_pos9mers.txt
+pseudo_file: data/MHC_pseudo_HLA_only.dat
+hla_type: null
+batch_size: 64
+seed: 46

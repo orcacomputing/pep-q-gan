@@ -1,0 +1,5 @@
+_target_: pepqgan.samples.get_samples.get_latent
+latent_type: sps_indist
+z_dim: 32
+batch_size: ${batch_size}
+samples_dir: path/to/samples
