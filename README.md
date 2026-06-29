@@ -125,7 +125,7 @@ The script will process the generated petides and create a folder `gen_peptides`
 
 **Prerequisites:**
 
-- NetMHCpan
+- NetMHCpan (more information on installation and usage can be found at https://services.healthtech.dtu.dk/services/NetMHCpan-4.2/)
 - Tab-separated input file with peptide and HLA columns
 
 **Parameters:**
@@ -193,3 +193,7 @@ The main configuration file is at `conf/config.yaml`. The configuration is manag
 
 - **Training Hyperparameters (`conf/training/`)**:
     - Configures learning rate, training iterations, and scheduling (e.g., `di5.yaml` which defines `learning_rate`, `discriminator_iterations`, `weight_decay`, `max_steps`, `gradient_penalty`, `log_interval`, and `save_interval`).
+
+## Quantum samples
+
+Quantum samples used for training WGAN-GP models can be obtained by emailing [wclements@orcacomputing.com](mailto:wclements@orcacomputing.com).
