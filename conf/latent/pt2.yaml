@@ -2,5 +2,4 @@ _target_: pepqgan.samples.get_samples.get_latent
 latent_type: pt2
 z_dim: 32
 batch_size: ${batch_size}
-samples_dir: /tank/data/pt1_samples/samples_neptune_${latent.z_dim}
-
+samples_dir: path/to/data
