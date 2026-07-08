@@ -12,5 +12,5 @@ defaults:
 train_data: data/HLA_pos9mers.txt
 pseudo_file: data/MHC_pseudo_HLA_only.dat
 hla_type: null
-batch_size: 64
+batch_size: 256
 seed: 46
