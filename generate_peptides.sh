@@ -6,7 +6,7 @@ gpus=(0 1 2 3 4 5 6 7)
 seeds=({42..70..2} {110..138..2})
 root_dir="outputs"
 
-# config_names=("pt2" "quantum_sps" "distinguishable_sps" "gaussian" "bernoulli")
+# config_names=("pt2" "quantum_gbs" "distinguishable_gbs" "gaussian" "bernoulli")
 config_names=("pt2" "gaussian")
 
 
