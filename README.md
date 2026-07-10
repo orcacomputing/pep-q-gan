@@ -1,6 +1,9 @@
-# pepqgan
+# Pep-Q-GAN
 
-Peptide generating hybrid quantum-classical GAN with HLA binding conditioning.
+Official implementation of the paper:
+"[Hybrid quantum-classical de novo design of MHC-binding peptides](https://www.biorxiv.org/content/early/2026/07/10/2026.07.09.736951)"
+
+This repository implements both, purely classical and hybrid quantum-classical, Generative Adversarial Networks (GANs) for generating of MHC class I-binding peptides. The hybrid models utilize quantum prior distributions that generate more binding peptides than classical ones.
 
 ## Installation
 
@@ -197,3 +200,21 @@ The main configuration file is at `conf/config.yaml`. The configuration is manag
 ## Quantum samples
 
 Quantum samples used for training WGAN-GP models can be obtained by emailing [wclements@orcacomputing.com](mailto:wclements@orcacomputing.com).
+
+## Citation
+
+Cite our paper using the following bibtex item:
+
+```bibtex
+@article {Engdal2026.07.09.736951,
+	author = {Engdal, Emilie Sofie and Funk, Jonathan and Bacarreza, Omar and Machado, Laura and Johansen, Kristoffer Haurum and Kemming, Janine and Farnsworth, Thorin and Brasas, Valentas and Lefevre-Morand, Rodrigue Yves Louis and Slysz, Mateusz and Noerregaard, Oliver Luscombe and Sandberg, Oliver August Dall Alba and Makarovskiy, Alexander and Lodahl, Peter and Acevedo-Rocha, Carlos G. and Kurowski, Krzysztof and Hadrup, Sine Reker and Clements, William R. and Jenkins, Timothy},
+	title = {Hybrid quantum-classical de novo design of MHC-binding peptides},
+	elocation-id = {2026.07.09.736951},
+	year = {2026},
+	doi = {10.64898/2026.07.09.736951},
+	URL = {https://www.biorxiv.org/content/early/2026/07/10/2026.07.09.736951},
+	eprint = {https://www.biorxiv.org/content/early/2026/07/10/2026.07.09.736951.full.pdf},
+	journal = {bioRxiv}
+}
+
+```
